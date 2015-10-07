@@ -1,22 +1,23 @@
 
-##Get Paid to build awesome Apps
-We’re looking for awesome developers who wants to build realtime apps with realtime insfratructure. We want you to help us build a beautiful collection of tutorials using appbase to build modern realtime applications. You can start working on a project which are listed below ( or you can suggest one ) and along with that you will be writing the complete tutorial on how you built it. So every project comes with working demo + blog post. Explain the philosophy and practical implications of the work you did.
+## Write for Appbase.io
 
-## What we have for you?
+Appbase.io is building a data streams API for database queries - it combines the what was traditionally done with a database API with realtime capabilities so all results are always returned via a continuous streams interface. We're just scratching the surface of what's possible with the API and are looking for long-form tutorial content showing how appbase.io can be used with other libraries to build reactive apps.
 
-You will get an awesome Appbase Tshirt. For every project you complete, you will get:
+## What do we have for you?
 
-- $100 Cash
-- $100 Appbase credits
-- Open source the project
-- Visibility of your article appearing in popular websites and social media.
+For every successful project, we are giving away:
 
-
-## Ongoing Contribution
-For the develoeprs who impress us, there will also be the opportunity to be regular, paid contributors to Appbase use case building team for the next cycle.
+- $100 in cash
+- $100 appbase.io credits
+- An appbase.io t-shirt
+- Publish under an open-source license
+- Greater visibility for your article through our 1000+ developer syndicate network
 
 
-##Ideas
+## Ongoing Contributions
+For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
+
+## Curated ideas that we would like to see written about:
 
 You can pick something from the list below or you can suggest your idea as well.
 
