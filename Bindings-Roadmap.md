@@ -15,6 +15,9 @@ We can build:
 ## Java
 
 1. Java library for appbase.io.
+    1. Streaming interface - https://docs.google.com/document/d/1mnp5JPrYa0gw1NZmXfVR3DIYLNERXlfsMPFz3nFzCE4/edit
+    2. Example implementation without streaming - github.com/nikunjness/ElasticSearchMadeEasy
+    3. https://github.com/sacheendra/JavaHttpStreamingExample
 
 ## Swift
 
