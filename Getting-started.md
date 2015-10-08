@@ -26,12 +26,21 @@ Language specific:
 
 
 Use case:
-- Bitcoin Price alert through sendgrid
+- Bitcoin Price alert through sendgrid - _Puneet Agrawal_
 - Making typeracer kind of multiplayer game
-- Turn Ola cabs Ride tracking API into streaming API
-- Building realtime newsfeed like Twitter of Facebook
-- Building live collaborative editor
 
+Preferred frontend framework: React.js, Angular.js 
+
+- Turn Ola cabs Ride tracking API into streaming API
+
+- Building real time newsfeed like Twitter of Facebook
+Since feeds are quite common in realtime web, show how you can build it with appbase. You will run a worker which will poll or get a streaming data source ( Like Twitter or Instagram) and index the data into Appbase, and then use Appbase API in the frontend to stream it realtime.
+You can look at reference article [here](http://www.codinginboulder.com/2013/08/17/building-a-newsfeed-with-pusher-websocket-rails-and-angularjs/) and [here](http://www.pubnub.com/blog/the-easiest-way-to-create-a-realtime-rss-feed-using-python-and-javascript/).
+Preferred frontend framework: React.js, Angular.js 
+
+- Building live collaborative editor
+Building very basic version of Google docs - something along the line of Firepad/coderpad.io. In the frontend, You can use [Quilljs](http://quilljs.com/) or any rich editor library. You will be using appbase to store and stream the document changes to all the subscribers realtime.
+Preferred frontend framework: React.js, Angular.js 
 
 Third Party APIs:
 - Implementing Appbase role based authentication using Passport js
