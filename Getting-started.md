@@ -32,6 +32,7 @@ Use case:
 Preferred frontend framework: React.js, Angular.js 
 
 - Turn Ola cabs Ride tracking API into streaming API
+You might have heard of [Twitter streaming API](https://dev.twitter.com/streaming/overview) and how awesome it is. The idea here is to showcase how you can build streaming API for your product. You can take example of Ola cabs API - they require polling every few seconds to track the ride. There are no continuous realtime updates. You can transform it to streaming API by polling the Ola cabs API and then indexing it into the Appbase. [Here](https://blog.pusher.com/pusher-realtime-reddit-api/) is how Pusher transformed Reddit API into realtime API.
 
 - Building real time newsfeed like Twitter of Facebook
 Since feeds are quite common in realtime web, show how you can build it with appbase. You will run a worker which will poll or get a streaming data source ( Like Twitter or Instagram) and index the data into Appbase, and then use Appbase API in the frontend to stream it realtime.
