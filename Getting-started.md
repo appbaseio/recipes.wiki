@@ -23,29 +23,28 @@ For the developers who impress us, there will be an opportunity to be involved i
 
 You can pick something from the list below or you can suggest your idea as well.
 
-1. Build a reactive app using React.JS  
+1. Build a reactive app using React.JS ``**Up for grabs**``  
    **Description:** This is a flexible idea where we would like to see an app built on React.JS with the appbase.io data streams API. The core principles should involve making queries with both *historic* and *new* data, which is directly binded to the view through JSON APIs.  
    **Example:** Build a jobsite notifier with angel.co APIs (https://angel.co/api/spec/jobs). This would involve a backend worker for inserting data into appbase.io through the Angel API at specific intervals and then using continuous queries from the React app to compose the view and allow filtering of job opportunity by city / country; whether remote ok; tags;  
    **Bonus Project:** Bonus points for building an email notifier interface using Sendgrid / Mailgun to then send emails whenever a job matches  
    **Tags:** ``React.JS``, ``appbase.io``, ``emails``, ``NodeJS``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
-Use case:
-- Bitcoin Price alert through sendgrid - _Puneet Agrawal_
-- Making typeracer kind of multiplayer game
 
-Preferred frontend framework: React.js, Angular.js 
+2. Bitcoin Price alert through sendgrid - _Puneet Agrawal_
 
-- Turn Ola cabs Ride tracking API into streaming API  
-You might have heard of [Twitter streaming API](https://dev.twitter.com/streaming/overview) and how awesome it is. The idea here is to showcase how you can build streaming API for your product. You can take example of Ola cabs API - they require polling every few seconds to track the ride. There are no continuous realtime updates. You can transform it to streaming API by polling the Ola cabs API and then indexing it into the Appbase. [Here](https://blog.pusher.com/pusher-realtime-reddit-api/) is how Pusher transformed Reddit API into realtime API.
+3. Making typeracer kind of multiplayer game  
+   Preferred frontend framework: React.js, Angular.js 
 
-- Building real time newsfeed like Twitter of Facebook
+4. Turn Ola cabs Ride tracking API into streaming API  
+   You might have heard of [Twitter streaming API](https://dev.twitter.com/streaming/overview) and how awesome it is. The idea here is to showcase how you can build streaming API for your product. You can take example of Ola cabs API - they require polling every few seconds to track the ride. There are no continuous realtime updates. You can transform it to streaming API by polling the Ola cabs API and then indexing it into the Appbase. [Here](https://blog.pusher.com/pusher-realtime-reddit-api/) is how Pusher transformed Reddit API into realtime API.
+
+5. Building real time newsfeed like Twitter of Facebook
 Since feeds are quite common in realtime web, show how you can build it with appbase. You will run a worker which will poll or get a streaming data source ( Like Twitter or Instagram) and index the data into Appbase, and then use Appbase API in the frontend to stream it realtime.
 You can look at reference article [here](http://www.codinginboulder.com/2013/08/17/building-a-newsfeed-with-pusher-websocket-rails-and-angularjs/) and [here](http://www.pubnub.com/blog/the-easiest-way-to-create-a-realtime-rss-feed-using-python-and-javascript/).
 Preferred frontend framework: React.js, Angular.js 
 
-- Building live collaborative editor
+1. Building live collaborative editor
 Building very basic version of Google docs - something along the line of Firepad/coderpad.io. In the frontend, You can use [Quilljs](http://quilljs.com/) or any rich editor library. You will be using appbase to store and stream the document changes to all the subscribers realtime.
 Preferred frontend framework: React.js, Angular.js 
 
-Third Party APIs:
-- Implementing Appbase role based authentication using Passport js
+1. Third Party APIs: Implementing Appbase role based authentication using Passport js
