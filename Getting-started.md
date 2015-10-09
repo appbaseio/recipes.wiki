@@ -19,7 +19,7 @@ For the developers who impress us, there will be an opportunity to be involved i
 
 ---
 
-# Curated ideas that we would like to see:
+# Some Curated Ideas:
 
 You can pick something from the list below or you can suggest your idea as well.
 
