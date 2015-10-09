@@ -35,21 +35,21 @@ You can pick something from the list below or you can suggest your idea as well.
    **Bonus Project:** Bonus points for building an email notifier interface using Sendgrid / Mailgun to then send emails whenever a job matches    
    **Tags:** ``appbase.io``, ``emails``, ``NodeJS``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
 
-3. Making typeracer kind of multiplayer game - ``**Up for grabs**``
+3. Making typeracer kind of multiplayer game - ``**Up for grabs**``  
    **Description:** We would like to see an app similar to type racer. The idea is that you will be making multi-player typing game where you will be streaming live score of all the players as soon as it changes. You will be required to track the position of the user in the content.  
    **Bonus Project:** Bonus points for getting the content from the Hacker news/Reddit titles and making people write them. It would be great to read the news by typing them.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
 
-4. Turn Ola cabs Ride tracking API into streaming API - ``**Up for grabs**``
+4. Turn Ola cabs Ride tracking API into streaming API - ``**Up for grabs**``  
    You might have heard of [Twitter streaming API](https://dev.twitter.com/streaming/overview) and how awesome it is. The idea here is to showcase how you can build streaming API for your product. You can take example of Ola cabs API - they require polling every few seconds to track the ride. There are no continuous realtime updates. You can transform it to streaming API by polling the Ola cabs API and then indexing it into the Appbase. [Here](https://blog.pusher.com/pusher-realtime-reddit-api/) is how Pusher transformed Reddit API into realtime API.
 
-5. Building real time newsfeed like Twitter of Facebook - ``**Up for grabs**``
+5. Building real time newsfeed like Twitter of Facebook - ``**Up for grabs**``  
 Since feeds are quite common in realtime web, show how you can build it with appbase. You will run a worker which will poll or get a streaming data source ( Like Twitter or Instagram) and index the data into Appbase, and then use Appbase API in the frontend to stream it realtime.
 You can look at reference article [here](http://www.codinginboulder.com/2013/08/17/building-a-newsfeed-with-pusher-websocket-rails-and-angularjs/) and [here](http://www.pubnub.com/blog/the-easiest-way-to-create-a-realtime-rss-feed-using-python-and-javascript/).
 Preferred frontend framework: React.js, Angular.js 
 
-1. Building live collaborative editor - ``**Up for grabs**``
+1. Building live collaborative editor - ``**Up for grabs**``  
 Building very basic version of Google docs - something along the line of Firepad/coderpad.io. In the frontend, You can use [Quilljs](http://quilljs.com/) or any rich editor library. You will be using appbase to store and stream the document changes to all the subscribers realtime.
 Preferred frontend framework: React.js, Angular.js 
 
-1. Third Party APIs: Implementing Appbase role based authentication using Passport js - ``**Up for grabs**``
+1. Third Party APIs: Implementing Appbase role based authentication using Passport js - ``**Up for grabs**``  
