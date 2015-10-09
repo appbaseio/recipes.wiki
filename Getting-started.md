@@ -36,7 +36,9 @@ You can pick something from the list below or you can suggest your idea as well.
    **Tags:** ``appbase.io``, ``emails``, ``NodeJS``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
 
 3. Making typeracer kind of multiplayer game  
-   Preferred frontend framework: React.js, Angular.js 
+   **Description:** We would like to see an app similar to type racer. The idea is that you will be making multi-player typing game where you will be streaming live score of all the players as soon as it changes. You will be required to track the position of the user in the content.
+   **Bonus Project:** Bonus points for getting the content from the Hacker news/Reddit titles and making people write them. It would be great to read the news by typing them.
+   **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
 
 4. Turn Ola cabs Ride tracking API into streaming API  
    You might have heard of [Twitter streaming API](https://dev.twitter.com/streaming/overview) and how awesome it is. The idea here is to showcase how you can build streaming API for your product. You can take example of Ola cabs API - they require polling every few seconds to track the ride. There are no continuous realtime updates. You can transform it to streaming API by polling the Ola cabs API and then indexing it into the Appbase. [Here](https://blog.pusher.com/pusher-realtime-reddit-api/) is how Pusher transformed Reddit API into realtime API.
