@@ -1,5 +1,5 @@
 
-## Write for Appbase.io
+# Write for Appbase.io
 
 Appbase.io is building a data streams API for database queries - it combines the what was traditionally done with a database API with realtime capabilities so all results are always returned via a continuous streams interface. We're just scratching the surface of what's possible with the API and are looking for long-form tutorial content showing how appbase.io can be used with other libraries to build reactive apps.
 
@@ -17,13 +17,17 @@ For every successful project, we are giving away:
 ## Ongoing Contributions
 For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
 
-## Curated ideas that we would like to see written about:
+---
+
+# Curated ideas that we would like to see:
 
 You can pick something from the list below or you can suggest your idea as well.
 
-Language specific:
-- Building realtime application in React.js with Appbase
-
+1. Build a reactive app using React.JS  
+   **Description:** This is a flexible idea where we would like to see an app built on React.JS with the appbase.io data streams API. The core principles should involve making queries with both *historic* and *new* data, which is directly binded to the view through JSON APIs.  
+   **Example:** Build a jobsite notifier with angel.co APIs (https://angel.co/api/spec/jobs). This would involve a backend worker for inserting data into appbase.io through the Angel API at specific intervals and then using continuous queries from the React app to compose the view and allow filtering of job opportunity by city / country; whether remote ok; tags;  
+   **Bonus Project:** Bonus points for building an email notifier interface using Sendgrid / Mailgun to then send emails whenever a job matches  
+   **Tags:** ``React.JS``, ``appbase.io``, ``emails``, ``NodeJS``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
 Use case:
 - Bitcoin Price alert through sendgrid - _Puneet Agrawal_
@@ -31,7 +35,7 @@ Use case:
 
 Preferred frontend framework: React.js, Angular.js 
 
-- Turn Ola cabs Ride tracking API into streaming API
+- Turn Ola cabs Ride tracking API into streaming API  
 You might have heard of [Twitter streaming API](https://dev.twitter.com/streaming/overview) and how awesome it is. The idea here is to showcase how you can build streaming API for your product. You can take example of Ola cabs API - they require polling every few seconds to track the ride. There are no continuous realtime updates. You can transform it to streaming API by polling the Ola cabs API and then indexing it into the Appbase. [Here](https://blog.pusher.com/pusher-realtime-reddit-api/) is how Pusher transformed Reddit API into realtime API.
 
 - Building real time newsfeed like Twitter of Facebook
