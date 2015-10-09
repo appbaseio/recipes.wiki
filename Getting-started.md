@@ -23,14 +23,14 @@ For the developers who impress us, there will be an opportunity to be involved i
 
 You can pick something from the list below or you can suggest your idea as well.
 
-1. Build a reactive app using React.JS ``**Up for grabs**``  
+- Build a reactive app using React.JS ``**Up for grabs**``  
    **Description:** This is a flexible idea where we would like to see an app built on React.JS with the appbase.io data streams API. The core principles should involve making queries with both *historic* and *new* data, which is directly binded to the view through JSON APIs.  
    **Example:** Build a jobsite notifier with angel.co APIs (https://angel.co/api/spec/jobs). This would involve a backend worker for inserting data into appbase.io through the Angel API at specific intervals and then using continuous queries from the React app to compose the view and allow filtering of job opportunity by city / country; whether remote ok; tags;  
    **Bonus Project:** Bonus points for building an email notifier interface using Sendgrid / Mailgun to then send emails whenever a job matches  
    **Tags:** ``React.JS``, ``appbase.io``, ``emails``, ``NodeJS``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
 
-2. Bitcoin Price alert through sendgrid - ``Puneet Agrawal``  
+- Bitcoin Price alert through sendgrid - ``Puneet Agrawal``  
    **Description:** We would like to see an app where one can set at alert for a condition on the bitcoin price and get notified whenever that satisfies. The condition could be, a fixed price or a range. This would involve a backend worker for inserting data into appbase.io by polling any Bitcoin price API at specific intervals and then using continuous queries from the Node.js app which will listen for every condition mentioned by the user.  
    **Bonus Project:** Bonus points for building an email notifier interface using Sendgrid / Mailgun to then send emails whenever a job matches    
    **Tags:** ``appbase.io``, ``emails``, ``NodeJS``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
