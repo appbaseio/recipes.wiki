@@ -44,12 +44,11 @@ You can pick something from the list below or you can suggest your idea as well.
    **Description:**  Recently launched Ola cabs API needs does not provide you continous update of the ride - you need to poll everytime you need an update. We can turn their API to streaming API. The idea is similar to building a real-time continuous API like [Twitter streaming API](https://dev.twitter.com/streaming/overview). This would involve a backend worker for inserting data into appbase.io by polling Ola cabs API at specific intervals and then anybody can subscribe to Appbase API. For your reference, [Here](https://blog.pusher.com/pusher-realtime-reddit-api/) is how Pusher transformed Reddit API into realtime API.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 5. Building real time newsfeed like Twitter or Facebook - ``**Up for grabs**``  
-Since feeds are quite common in realtime web, show how you can build it with appbase. You will run a worker which will poll or get a streaming data source ( Like Twitter or Instagram) and index the data into Appbase, and then use Appbase API in the frontend to stream it realtime.
-You can look at reference article [here](http://www.codinginboulder.com/2013/08/17/building-a-newsfeed-with-pusher-websocket-rails-and-angularjs/) and [here](http://www.pubnub.com/blog/the-easiest-way-to-create-a-realtime-rss-feed-using-python-and-javascript/).
-Preferred frontend framework: React.js, Angular.js 
+   **Description:** We would like to show developers how they can build realtime personalized newsfee. You can populate the data for the feed by running a backend worker for inserting data into appbase.io which will poll any data API at specific intervals or streaming data source ( Like Twitter or Instagram ). In the frontend, you still run the streaming query of appbase which will serve the purpose of showing the historical data along with the real time update with just one query. You can look at reference article [here](http://www.codinginboulder.com/2013/08/17/building-a-newsfeed-with-pusher-websocket-rails-and-angularjs/) and [here](http://www.pubnub.com/blog/the-easiest-way-to-create-a-realtime-rss-feed-using-python-and-javascript/).
+   **Bonus Project:** Bonus points for implement the follower mechanism like twitter and showing the newsfeed only to the followers/subscribers. 
+   **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
 
-1. Building live collaborative editor - ``**Up for grabs**``  
-Building very basic version of Google docs - something along the line of Firepad/coderpad.io. In the frontend, You can use [Quilljs](http://quilljs.com/) or any rich editor library. You will be using appbase to store and stream the document changes to all the subscribers realtime.
-Preferred frontend framework: React.js, Angular.js 
-
-1. Third Party APIs: Implementing Appbase role based authentication using Passport js - ``**Up for grabs**``  
+6. Implementing Appbase role based Authorization using Passport.js - ``**Up for grabs**``  
+   **Description:** In many scenarios, we need to authorize the role of the person for allowing him to have write access on the data. To control who will have write access for Appbase in Node.js, We would use Passport.js to authenticate and then authorize the conditions based on the roles.  
+   **Example:** Based on the pricing plan, restrict the API.  
+   **Tags:** ``Node.js``, ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
