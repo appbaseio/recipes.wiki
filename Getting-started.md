@@ -13,6 +13,11 @@ For every successful project, we are giving away:
 - Publish under an open-source license
 - Greater visibility for your article through our 1000+ developer syndicate network
 
+## Completed Projects:  
+- Build A Web Application with Backbone by Listening for Events - [Blog](https://scotch.io/tutorials/build-a-web-application-with-backbone-by-listening-for-events) | [Demo](https://pubsub-with-backbone-events.herokuapp.com/) | [Code](https://github.com/igorlima/pubsub-with-backbone-events)  
+- Real-Time Graph Database as a Service with Appbase - [Blog](https://scotch.io/tutorials/real-time-graph-database-as-a-service-with-appbase) | [Demo](https://sample-appbase-with-d3.herokuapp.com/) | [Code](https://github.com/igorlima/sample_appbase_with_d3)  
+- Twitter on Appbase - [Blog](http://news.appbase.io/twitter-appbase/) | [Demo](http://twitter.appbase.io/) | [Code](http://twitter.appbase.io/docs/ng-code.html)
+
 ---
 
 # Some Curated Ideas:
