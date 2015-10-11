@@ -13,10 +13,6 @@ For every successful project, we are giving away:
 - Publish under an open-source license
 - Greater visibility for your article through our 1000+ developer syndicate network
 
-
-## Ongoing Contributions
-For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
-
 ---
 
 # Some Curated Ideas:
@@ -52,3 +48,6 @@ You can pick something from the list below or you can suggest your idea as well.
    **Description:** In many scenarios, we need to authorize the role of the person for allowing him to have write access on the data. To control who will have write access for Appbase in Node.js, We would use Passport.js to authenticate and then authorize the conditions based on the roles.  
    **Example:** Based on the pricing plan, restrict the API.  
    **Tags:** ``Node.js``, ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
+
+## Ongoing Contributions
+For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
