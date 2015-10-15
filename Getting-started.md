@@ -5,15 +5,17 @@ Appbase.io is building a data streams API for database queries - it combines the
 
 Instead of polling the database for changes, you can now tell Appbase to continuously push updated query results to applications in realtime. This is the start of an exciting new database access model that should make building modern, realtime apps dramatically easier. We're just scratching the surface of what's possible with the API and are looking for long-form tutorial content showing how appbase.io can be used with other libraries to build reactive apps.
 
+## How it works?
+
+You create an open-source project that uses appbase.io with a reactive frontend (or a different system) and write about it. We editorialize the content and publish it to our syndicate of 1000+ developers. Depending on the quality and descriptives of writing (code snippets, images), we pay between $100 - $200 for each article.
+
 ## What do we have for you?
 
 For every successful project, we are giving away:
 
-- $100 in cash
-- $100 appbase.io credits
-- An appbase.io t-shirt
-- Publish under an open-source license
-- Greater visibility for your article through our 1000+ developer syndicate network
+- ($100 - $200) in cash
+- $100 in appbase.io credits
+- An appbase.io t-shirt (availability depends on our stock)
 
 ## Completed Projects:  
 - Build A Web Application with Backbone by Listening for Events - [Blog](https://scotch.io/tutorials/build-a-web-application-with-backbone-by-listening-for-events) | [Demo](https://pubsub-with-backbone-events.herokuapp.com/) | [Code](https://github.com/igorlima/pubsub-with-backbone-events)  
