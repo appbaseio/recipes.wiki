@@ -1,5 +1,5 @@
 
-# Get paid to write and build cool stuff with Appbase.io
+# Get paid to build and write cool stuff with Appbase.io
 
 Appbase.io is building a data streams API for database queries - it combines the what was traditionally done with a database API with realtime capabilities so all results are always returned via a continuous streams interface. 
 
