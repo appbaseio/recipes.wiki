@@ -19,7 +19,7 @@ For every successful project, we are giving away:
 
 ## Getting started
 - You can find our docs [here](docs.appbase.io).  
-- We use slack for our communication, so if you've any doubts or ideas, you can ping us at slack.appbase.io.
+- We use slack for our communication, so if you've any doubts or ideas, you can ping us at [slack.appbase.io](http://slack.appbase.io).
 
 ## Completed Projects:  
 - Build A Web Application with Backbone by Listening for Events - [Blog](https://scotch.io/tutorials/build-a-web-application-with-backbone-by-listening-for-events) | [Demo](https://pubsub-with-backbone-events.herokuapp.com/) | [Code](https://github.com/igorlima/pubsub-with-backbone-events)  
