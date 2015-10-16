@@ -7,6 +7,10 @@ Instead of polling the database for changes, you can now tell Appbase to continu
 
 ![](http://i.imgur.com/Nu6D4h5.png)
 
+## The Program  
+
+![](http://i.imgur.com/YZyoYAz.png)
+
 ## How it works?
 
 You create an open-source project that uses appbase.io with a reactive frontend (or a different system) and write about it. We editorialize the content and publish it to our syndicate of 1000+ developers. Depending on the quality and descriptives of writing (code snippets, images), we pay between $100 - $200 for each article.
