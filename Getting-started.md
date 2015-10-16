@@ -17,6 +17,10 @@ For every successful project, we are giving away:
 - $100 in appbase.io credits
 - An appbase.io t-shirt (availability depends on our stock)
 
+## Getting started
+- You can find our docs [here](docs.appbase.io).  
+- We use slack for our communication, so if you've any doubts or ideas, you can ping us [here](http://slack.appbase.io/).
+
 ## Completed Projects:  
 - Build A Web Application with Backbone by Listening for Events - [Blog](https://scotch.io/tutorials/build-a-web-application-with-backbone-by-listening-for-events) | [Demo](https://pubsub-with-backbone-events.herokuapp.com/) | [Code](https://github.com/igorlima/pubsub-with-backbone-events)  
 - Real-Time Graph Database as a Service with Appbase - [Blog](https://scotch.io/tutorials/real-time-graph-database-as-a-service-with-appbase) | [Demo](https://sample-appbase-with-d3.herokuapp.com/) | [Code](https://github.com/igorlima/sample_appbase_with_d3)  
