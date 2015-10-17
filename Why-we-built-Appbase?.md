@@ -2,6 +2,8 @@ SQL Databases were desiged in the refresh page generation and where real time wa
 
 The query-response database access model works well on the web because it maps directly to HTTP’s request-response. However, modern marketplaces, streaming analytics apps, multiplayer games, and collaborative web and mobile apps require sending data directly to the client in realtime. For example, when a user changes the position of a button in a collaborative design app, the server has to notify other users that are simultaneously working on the same project. Web browsers support these use cases via WebSockets and long-lived HTTP connections, but adapting database systems to realtime needs still presents a huge engineering challenge.
 
+A naive way to support live updates is to periodically poll the database for changes, but this solution is unworkable because it entails a tradeoff between the number of concurrent users and the polling interval. Even a small number of users polling the database will place a tremendous load on the database servers, requiring the administrator to increase the polling interval. In turn, high polling intervals very quickly result in an untenable user experience.
+
 So we were hunting for a modern infrastructure setup, that could cut development time for the browser and mobile applications we build today, and we had a few goals in mind:
 
 - It should feel like an API. Having CRUD operations on key-value objects that we can group and filter is routine for web projects. Little to no schema should be required.  
