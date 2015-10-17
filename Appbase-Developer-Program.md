@@ -83,5 +83,9 @@ You can pick something from the list below or you can suggest your idea as well.
    **Description:** The idea is to build a realtime stat notification to showcase how many users are viewing the page currently. For example, Expedia (and other hotel sites) have alerts that come and go that say things such as, "17 people have booked this hotel this week.". Basically, people are more inclined to buy something or perform actions if they believe that other people have done the same. It gives them confidence and a belief that their actions are 'approved' by other people. [Here](http://ux.stackexchange.com/questions/33515/are-live-stats-effective-e-g-5-people-are-viewing-this-hotel-right-now) is the reference to the problem statement.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
+9. Twitter like streaming search using Appbase - **``Up for grabs``**  
+   **Description:** Twitter has really awesome search which is not only fast but beyond realtime. Whenever I search for any hashtags, it does not only show old results but also pushes the tweets which were created after you searched and matches your search query. The idea is to showcase how one can built streaming search like Twitter using Appbase.  
+   **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
+
 ## Ongoing Contributions
 For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
