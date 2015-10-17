@@ -12,6 +12,8 @@ So we were hunting for a modern infrastructure setup, that could cut development
 
 - Something that updates in-memory objects on many devices in real time would be great basically.  
 
+- Something that does not just retrieve the data but also computes complex aggregations to machine learning MapReduce in real-time.
+
 - Actually, it should just be a smart glue layer in-between existing components, and try to own as little functionality as possible. No new package manager needed.  
 
 - And since it’s thin, it should be unopinionated about the front-end. There are many excellent Javascript front-end frameworks available, and things are changing fast, so we don’t want any lock-in.
