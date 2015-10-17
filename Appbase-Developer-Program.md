@@ -5,7 +5,9 @@ Appbase.io is building a data streams API for database queries - it combines the
 
 Instead of polling the database for changes, you can now tell Appbase to continuously push updated query results to applications in realtime. This is the start of an exciting new database access model that should make building modern, realtime apps dramatically easier. We're just scratching the surface of what's possible with the API and are looking for long-form tutorial content showing how appbase.io can be used with other libraries to build reactive apps.
 
-![](http://i.imgur.com/Nu6D4h5.png)
+![](http://i.imgur.com/Nu6D4h5.png)  
+
+[why we built Appbase?](https://github.com/appbaseio/recipes/wiki/Why-we-built-Appbase)  
 
 ## The Program  
 
