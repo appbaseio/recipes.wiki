@@ -1,4 +1,4 @@
-SQL Databases were desiged in the refresh page generation and where real time was becoming a requirement, they started to lose out. It was designed for pull instead of push, and that’s where the classic data architecture was failing us. 
+SQL Databases were desiged during the refresh page generation and when real time was becoming a requirement, they started to lose out. It was designed for pull instead of push, and that’s where the classic data architecture was failing us. 
 
 The query-response database access model works well on the web because it maps directly to HTTP’s request-response. However, modern marketplaces, streaming analytics apps, multiplayer games, and collaborative web and mobile apps require sending data directly to the client in realtime. For example, when a user changes the position of a button in a collaborative design app, the server has to notify other users that are simultaneously working on the same project. Web browsers support these use cases via WebSockets and long-lived HTTP connections, but adapting database systems to realtime needs still presents a huge engineering challenge.
 
