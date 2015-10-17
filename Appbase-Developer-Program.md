@@ -7,7 +7,7 @@ Instead of polling the database for changes, you can now tell Appbase to continu
 
 ![](http://i.imgur.com/Nu6D4h5.png)  
 
-[why we built Appbase?](https://github.com/appbaseio/recipes/wiki/Why-we-built-Appbase)  
+[Why we built Appbase?](https://github.com/appbaseio/recipes/wiki/Why-we-built-Appbase%3F)  
 
 ## The Program  
 
