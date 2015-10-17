@@ -15,7 +15,7 @@ Instead of polling the database for changes, you can now tell Appbase to continu
 
 ## How it works?
 
-You create an open-source project that uses appbase.io with a reactive frontend (or a different system) and write about it. We editorialize the content and publish it to our syndicate of 1000+ developers. Depending on the quality and descriptives of writing (code snippets, images), we pay between $100 - $200 for each article.
+You create an open-source project that uses appbase.io with a reactive frontend (or a different system) and write about it. We editorialize the content and publish it to our syndicate of 1000+ developers. Generally it takes 3-7 days to complete one project. Depending on the quality and descriptives of writing (code snippets, images), we pay between $100 - $200 for each article.
 
 ## What do we have for you?
 
