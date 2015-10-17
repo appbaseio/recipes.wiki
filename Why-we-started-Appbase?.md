@@ -2,7 +2,7 @@ SQL Databases were desiged in the refresh page generation and where real time wa
 
 - It should feel like an API. Having CRUD operations on key-value objects that we can group and filter is routine for web projects. Little to no schema should be required.  
 
-- But, as a twist, you should be able to subscribe to data objects, instead of just getting a snapshot of them. We need something that sits on top of publish-subscribe systems, which handle the push of data really well, and transforms that data into actual, synchronized objects that we can work with immediately – without needing to still wire up a lot of boilerplate.  
+- But, as a twist, you should be able to subscribe to data objects, instead of just getting a snapshot of them. We need something that sits on top of publish-subscribe systems, which handle the push of data really well, and allow you to query in streaming fashion.
 
 - Something that updates in-memory objects on many devices in real time would be great basically.  
 
