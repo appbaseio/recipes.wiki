@@ -84,7 +84,7 @@ You can pick something from the list below or you can suggest your idea as well.
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
 9. Twitter like streaming search using Appbase - **``Up for grabs``**  
-   **Description:** Twitter has really awesome search which is not only fast but beyond realtime. Whenever I search for any hashtags, it does not only show old results but also pushes the tweets which were created after you searched and matches your search query. The idea is to showcase how one can built streaming search like Twitter using Appbase.  
+   **Description:** Twitter has really awesome search which is not only fast but beyond realtime. Whenever I search for any hashtags, it does not only show old results but also pushes the tweets which were created after you searched and matches your search query. The idea is to showcase how one can built streaming search like Twitter using Appbase. This project is highly conceptual and would require you to completely explain the difference from the alternatives. [Here](http://www.confluent.io/blog/real-time-full-text-search-with-luwak-and-samza/) is the reference blog post that we want to write.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
 ## Ongoing Contributions
