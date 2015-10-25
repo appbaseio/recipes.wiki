@@ -1,47 +1,49 @@
 
 # Get paid to write and build cool stuff with Appbase.io
 
-Appbase.io is building a data streams API for database queries - it combines the what was traditionally done with a database API with realtime capabilities so all results are always returned via a continuous streams interface. 
+[Appbase.io](https://appbase.io) offers a data streams API for building reactive interfaces. It allows to query realtime streams with the same convenience as querying a historical database. We have only scratched the surface of what's possible with the API.
 
-Instead of polling the database for changes, you can now tell Appbase to continuously push updated query results to applications in realtime. This is the start of an exciting new database access model that should make building modern, realtime apps dramatically easier. We're just scratching the surface of what's possible with the API and are looking for long-form tutorial content showing how appbase.io can be used with other libraries to build reactive apps.
+We are looking for creative showcases and tutorials on how reactive apps can be built with frontend libraries using appbase.io.
 
-![](http://i.imgur.com/Nu6D4h5.png)  
-
-[Why we built Appbase?](https://github.com/appbaseio/recipes/wiki/Why-we-built-Appbase%3F)  
+![Appbase.io reach today](http://i.imgur.com/Nu6D4h5.png)  
 
 ## The Program  
 
+### You 
+
+* Build something awesome leveraging appbase.io's datastream APIs.
+* Write a long form article explaining the awesome.
+
+### We
+
+* Editorialize and publish the article and codebase to our syndicated network of 1000+ developers.
+* Pay between $100 - $200 per article (via Google Wallet / Bitcoin / Paypal) depending on content length and quality, including code samples and lot of images.
+* Provide $100 in appbase.io credits that can be used anytime over the next year.
+* An appbase.io t-shirt (availability depends on our stock).
+
 ![](http://i.imgur.com/YZyoYAz.png)
 
-## How it works?
+***
 
-You create an open-source project that uses appbase.io with a reactive frontend (or a different system) and write about it. We editorialize the content and publish it to our syndicate of 1000+ developers. Generally it takes 3-7 days to complete one project. Depending on the quality and descriptives of writing (code snippets, images), we pay between $100 - $200 for each article.
 
-## What do we have for you?
+## Getting Started
+- [Docs](http://docs.appbase.io) are a good place to get started.  
+- We hang out at [slack.appbase.io](http://slack.appbase.io). Come see us for any feedback, ideas or just some good ol' chat.
 
-For every successful project, we are giving away:
 
-- ($100 - $200) in cash
-- $100 in appbase.io credits
-- An appbase.io t-shirt (availability depends on our stock)
-
-## Getting started
-- You can find our docs [here](docs.appbase.io).  
-- We use slack for our communication, so if you've any doubts or ideas, you can ping us at [slack.appbase.io](http://slack.appbase.io).
-
-## Completed Projects:  
+You can also check out some of our **completed projects**:  
 - Build A Web Application with Backbone by Listening for Events - [Blog](https://scotch.io/tutorials/build-a-web-application-with-backbone-by-listening-for-events) | [Demo](https://pubsub-with-backbone-events.herokuapp.com/) | [Code](https://github.com/igorlima/pubsub-with-backbone-events)  
 - Real-Time Graph Database as a Service with Appbase - [Blog](https://scotch.io/tutorials/real-time-graph-database-as-a-service-with-appbase) | [Demo](https://sample-appbase-with-d3.herokuapp.com/) | [Code](https://github.com/igorlima/sample_appbase_with_d3)  
 - How to create a twitter clone in 300 lines of AngularJS using Appbase - [Blog](http://news.appbase.io/twitter-appbase/) | [Demo](http://twitter.appbase.io/) | [Code](http://twitter.appbase.io/docs/ng-code.html)  
 - Realtime Colloboration tool to make meetings useful - [Demo](http://hooli.io/)  
 - Building a realtime NodeJS app with Appbase - [Blog](http://news.appbase.io/appbase-on-nodejs/) | [Demo](http://appbaseio.github.io/jam-with-friends/) | [Code](https://github.com/sagarchandarana123/Auth-Example/) 
 -  Building meetupblast: An app for the most happening meetups - [Blog](http://news.appbase.io/meetupblast/) | [Demo](http://appbaseio.github.io/meetupblast/) | [Code](https://github.com/appbaseio/meetupblast) 
-- Foursquare realtime checkins - [Code](https://github.com/rishiloyola/CheckedIn)  
+- Foursquare realtime checkins - [Demo](http://rishiloyola.github.io/Now/src/index.html) | [Code](https://github.com/rishiloyola/Now)  
 - Realtime users view on WebGl Globe - [Demo](http://yask123.github.io/RealtimeUsersWebgl-Globe/) | [Code](https://github.com/yask123/RealtimeUsersWebgl-Globe)
 
 ---
 
-# Some Curated Ideas:
+# Curated Ideas
 
 You can pick something from the list below or you can suggest your idea as well.
 
