@@ -88,7 +88,7 @@ You can pick something from the list below or you can suggest your idea as well.
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
   
 10. Build a live blogging platform using React.JS and Appbase
-**Description:** Blogging platform allows user to create their own blog with live feeds on it. The idea is to have live discussion on your blog. So people can come and comment on your blog posts. It will be tool like [Tinypress](https://tinypress.co/) which will allow user to create their blog on github.
+    **Description:** Blogging platform allows user to create their own blog with live feeds on it. The idea is to have live discussion on your blog. So people can come and comment on your blog posts. It will be tool like [Tinypress](https://tinypress.co/) which will allow user to create their blog on github.
    **Tags:** ``appbase.io``, ``React.js``
 
 ## Ongoing Contributions
