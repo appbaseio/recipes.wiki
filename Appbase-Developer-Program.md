@@ -21,7 +21,7 @@ We are looking for creative showcases and tutorials on how reactive apps can be 
 * Provide $100 in appbase.io credits that can be used anytime over the next year.
 * An appbase.io t-shirt (availability depends on our stock).
 
-![](http://i.imgur.com/YZyoYAz.png)
+![](http://i.imgur.com/AIFciVs.png)
 
 ***
 
