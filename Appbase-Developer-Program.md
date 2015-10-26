@@ -111,7 +111,7 @@ You can pick something from the list below or you can suggest your idea as well.
     **Description:** - Build a consumer for Kinesis streams that imports data into an appbase.io app. AWS Kinesis is nifty for using as an event source for realtime data. A kinesis consumer would take all the data from the Kinesis stream and store into an appbase.io app for a realtime queriable consumption. This should be a standalone software with a CLI interface.
     **Blog Post:** - Blog post should touch on the use-cases of Kinesis and why importing data into appbase.io is useful (for realtime queries), should have a step-by-step tutorial on how to use it.  
     **Reference:** - [1] http://docs.aws.amazon.com/kinesis/latest/dev/amazon-kinesis-consumers.html  
-                     [2] https://github.com/sendgridlabs/go-kinesis
+                     [2] https://github.com/sendgridlabs/go-kinesis  
     **Tags:** ``appbase.io``, ``Kinesis``, ``Go``, ``Java``
 
 14. Socket.io + appbase.io - **``Up for grabs``**  
