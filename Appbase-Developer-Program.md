@@ -114,8 +114,15 @@ You can pick something from the list below or you can suggest your idea as well.
                      [2] https://github.com/sendgridlabs/go-kinesis
     **Tags:** ``appbase.io``, ``Kinesis``, ``Go``, ``Java``
 
-<s>8. Live stat notification using Appbase - **``Up for grabs``**  
+14. Socket.io + appbase.io - **``Up for grabs``**  
+    **Description:** - Combine socket.io interface with appbase.io to provide richer functionality like number of live listeners on a given query / document stream. This will involve a backend worker where appbase.io connects with socket.io using security rules and a frontend UI which reactively fetches data from socket.io channels.  
+    **Blog Post:** - Explains when socket.io is useful with appbase - 1.) security middleware, 2.) knowing live users on a query.  
+    **Tags:** ``appbase.io``, ``socket.io``, ``Javascript``
+
+15. Live stat notification using Appbase - **``Up for grabs``**  
    **Description:** The idea is to build a realtime stat notification to showcase how many users are viewing the page currently. For example, Expedia (and other hotel sites) have alerts that come and go that say things such as, "17 people have booked this hotel this week.". Basically, people are more inclined to buy something or perform actions if they believe that other people have done the same. It gives them confidence and a belief that their actions are 'approved' by other people. [Here](http://ux.stackexchange.com/questions/33515/are-live-stats-effective-e-g-5-people-are-viewing-this-hotel-right-now) is the reference to the problem statement.  
-   **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)</s>  
+   **References:** This uses the socket.io + appbase.io idea, and needs that for showing live user statistics.  
+   **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)   
+
 ## Ongoing Contributions
 For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
