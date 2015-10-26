@@ -124,5 +124,10 @@ You can pick something from the list below or you can suggest your idea as well.
    **References:** This uses the socket.io + appbase.io idea, and needs that for showing live user statistics.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)   
 
+16. ElasticSearch data importer / exporter for Appbase - **``Up for grabs``**  
+    **Description:** Import data from your ElasticSearch index into appbase.io or export data from an appbase.io app to an ElasticSearch index. Must use bulk indexing APIs for saving network bandwidths.  
+    **Reference:** [1] https://www.npmjs.com/package/elasticsearch-reindex, this already reindexes at a type level. The idea with this plugin is to work at an index level with an appbase.io friendly interface.  
+    **Tags:** ``appbase.io``, ``ElasticSearch``
+
 ## Ongoing Contributions
 For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
