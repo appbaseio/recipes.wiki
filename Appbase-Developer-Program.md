@@ -119,7 +119,7 @@ You can pick something from the list below or you can suggest your idea as well.
     **Blog Post:** - Explains when socket.io is useful with appbase - 1.) security middleware, 2.) knowing live users on a query.  
     **Tags:** ``appbase.io``, ``socket.io``, ``Javascript``
 
-15. Live stat notification using Appbase - **``Up for grabs``**  
+15. Live stat notification using Appbase - ``Yask Srivastava``    
    **Description:** The idea is to build a realtime stat notification to showcase how many users are viewing the page currently. For example, Expedia (and other hotel sites) have alerts that come and go that say things such as, "17 people have booked this hotel this week.". Basically, people are more inclined to buy something or perform actions if they believe that other people have done the same. It gives them confidence and a belief that their actions are 'approved' by other people. [Here](http://ux.stackexchange.com/questions/33515/are-live-stats-effective-e-g-5-people-are-viewing-this-hotel-right-now) is the reference to the problem statement.  
    **References:** This uses the socket.io + appbase.io idea, and needs that for showing live user statistics.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)   
