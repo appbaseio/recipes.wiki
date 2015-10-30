@@ -134,5 +134,9 @@ You can pick something from the list below or you can suggest your idea as well.
    **Bonus Project:** Bonus points for building a feed where you can show the prices that have really high discount going on.  
    **Tags:** ``appbase.io``,``React.js``, ``emails``, ``NodeJS``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
+18. Realtime Notifications with Appbase - **``Up for grabs``**  
+   **Description:** Notifications are vital part of product these days. We would like to see an app where you have realtime notifications like Facebook. Notifications will be send based on the condition mentioned. You can simulate it by showing three different instances which are listening to notifications based on certain condition and then there will be a module which sends the notification with given condition. For example, you've following details of users - App version no, location, age, profession etc. Now one can send the notification to someone who is older than 21 years using version below 2.0 and is from India. The blog post should clearly showcase how one can implement realtime notifications for their products.  
+   **Tags:** ``appbase.io``,``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
+
 ## Ongoing Contributions
 For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
