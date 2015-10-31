@@ -140,7 +140,7 @@ You can pick something from the list below or you can suggest your idea as well.
 
 
 18. Workout spot tracking with Ionic - **``Up for grabs``**  
-   **Description:** We want to build an app in Ionic which will show which are the most interesting places to workout in the city. The app should show realtime location of people, allow users to see the popular tracks and follow the track people who are walking/running right now.
+   **Description:** We want to build an app in Ionic which will show which are the most interesting places to workout in the city. The app should show realtime location of people, allow users to see the popular tracks and follow the track people who are walking/running right now.  
    **Tags:** ``appbase.io``, ``Ionic``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``Javascript``  
 
 ## Ongoing Contributions
