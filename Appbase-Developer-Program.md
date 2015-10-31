@@ -141,7 +141,11 @@ You can pick something from the list below or you can suggest your idea as well.
 
 18. Workout spot tracking with Ionic - **``Up for grabs``**  
    **Description:** We want to build an app in Ionic which will show which are the most interesting places to workout in the city. The app should show realtime location of people, allow users to see the popular tracks and follow the track people who are walking/running right now. You will be using Appbase to streaming the live location of the users and outlining the path.  
-   **Tags:** ``appbase.io``, ``Ionic``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``Javascript``  
+   **Tags:** ``appbase.io``, ``Ionic``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``Javascript`` 
+
+20. Realtime working on status reporting with Appbase - **``Up for grabs``**  
+   **Description:** We would like to see an website where people can update what they are working on right now and can finish it whenever they are done. You will show the live feed of what people are working on right now and how long did it take for them to complete it. There should be option to make public groups (like companies) and everyone can track whatever everyone in the team is working on. You can checkout the reference to similar website [Workingon here](https://www.workingon.co/) but you will make it public strea.  
+   **Tags:** ``appbase.io``,``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)   
 
 ## Ongoing Contributions
 For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
