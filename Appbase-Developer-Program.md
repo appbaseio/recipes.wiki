@@ -144,7 +144,7 @@ You can pick something from the list below or you can suggest your idea as well.
    **Tags:** ``appbase.io``, ``Ionic``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``Javascript`` 
 
 20. Realtime working on status reporting with Appbase - **``Up for grabs``**  
-   **Description:** We would like to see an website where people can update what they are working on right now and can finish it whenever they are done. You will show the live feed of what people are working on right now and how long did it take for them to complete it. There should be option to make public groups (like companies) and everyone can track whatever everyone in the team is working on. You can checkout the reference to similar website [Workingon here](https://www.workingon.co/) but you will make it public strea.  
+   **Description:** We would like to see an website where people can update what they are working on right now and can finish it whenever they are done. You will show the live feed of what people are working on right now and how long did it take for them to complete it. Few example posts can be like they went to gym and did push up or trying to impress a girl, solving a bug, etc. There should be option to make public groups (like companies) and everyone can track whatever everyone in the team is working on. You can checkout the reference to similar website [Workingon here](https://www.workingon.co/) but you will make it public strea.  
    **Tags:** ``appbase.io``,``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)   
 
 ## Ongoing Contributions
