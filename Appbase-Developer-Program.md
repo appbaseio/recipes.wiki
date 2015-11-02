@@ -130,7 +130,7 @@ You can pick something from the list below or you can suggest your idea as well.
     **Reference:** [1] https://www.npmjs.com/package/elasticsearch-reindex, this already reindexes at a type level. The idea with this plugin is to work at an index level with an appbase.io friendly interface.  
     **Tags:** ``appbase.io``, ``ElasticSearch``  
 
-17. Ecommerce price drop alert through sendgrid - **``Up for grabs``**  
+17. Ecommerce price drop alert through sendgrid - ``Up Puneet Agarwal``  
    **Description:** We would like to see an app where one can set price alert for the products on the famous ecommerce websites like Flipkart/Amazon. The condition could be, a fixed price, less than a amount, % change or simple gets any amount below current price. Users will get notified via e-mail whenever that satisfies. This would involve a backend worker for inserting data into appbase.io by polling the current price of product specified at specific intervals and then using continuous queries from the Node.js app which will listen for every condition mentioned by the user. You can take the input of the product through the webpage or chrome extension that sniffs it directly from the e-commerce website and allow the users to submit the condition directly from there.    
    **Bonus Project:** Bonus points for building a feed where you can show the prices that have really high discount going on.  
    **Tags:** ``appbase.io``,``React.js``, ``emails``, ``NodeJS``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
