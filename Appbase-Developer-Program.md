@@ -79,7 +79,7 @@ You can pick something from the list below or you can suggest your idea as well.
    **Example:** Based on the pricing plan, restrict the API.  
    **Tags:** ``Node.js``, ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
-7. Implementing surge pricing using Appbase - **``Up for grabs``**  
+7. Implementing surge pricing using Appbase - **``Yask Srivastava``**  
    **Description:** We would like to build Uber like surge pricing using Appbase. This is the perfect solution to match supply and demand. It’s classic economics, supposedly: “Prices go up to encourage more drivers to go online. The increase in price is proportionate to demand".  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
