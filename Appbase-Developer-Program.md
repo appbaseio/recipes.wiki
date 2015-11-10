@@ -23,6 +23,13 @@ We are looking for creative showcases and tutorials on how reactive apps can be 
 
 ![](http://i.imgur.com/AIFciVs.png)
 
+
+### Project Deadline
+
+* Once you have started working on the project, you are required to complete it in 2 weeks with the review.
+* We suggest to complete the first draft of code in 3 days and send it for review. Make the required changes by the end of the first week.
+* Spend first 3 days of second work to write the draft of the blog post and then work on the required changes. It should be ready to launch by the end of the second week.
+
 ***
 
 
