@@ -23,20 +23,13 @@ We are looking for creative showcases and tutorials on how reactive apps can be 
 
 ![](http://i.imgur.com/AIFciVs.png)
 
-
-### Project Deadline
-
-* Once you have started working on the project, you are required to complete it in 2 weeks with the review.
-* We suggest to complete the first draft of code in 3 days and send it for review. Make the required changes by the end of the first week.
-* Spend first 3 days of second work to write the draft of the blog post and then work on the required changes. It should be ready to launch by the end of the second week.
-
 ***
 
 
 ## Getting Started
 
 ### Step 1
-Signup on [Appbase] (http://appbase.io)   
+Signup on [Appbase](http://appbase.io).   
 
 ### Step 2
 We hang out on Slack. Come see us at [slack.appbase.io](http://slack.appbase.io) for any feedback, ideas or just some good ol' chat.   
@@ -48,8 +41,9 @@ Go though our [Docs](http://docs.appbase.io). Make your first API call on Appbas
 After you have made your first API call on Appbase, go through the curated list of the ideas below and discuss with us on [Slack](http://appbase-stream.slack.com) what interests you the most. You can also suggest your own ideas.
 
 ### Step 5
-After we confirm the project on slack, add your name to the project and you're ready to go!
+After we confirm the project on slack, add your name to the project and you're locked!
 
+Typically, it takes between a week or two to complete these projects, keeping in mind the busy schedules. However - if we don't hear from you in this timeframe, the project will be reassigned to someone else.
 
 You can also check out some of our **completed projects**:  
 - Build A Web Application with Backbone by Listening for Events - [Blog](https://scotch.io/tutorials/build-a-web-application-with-backbone-by-listening-for-events) | [Demo](https://pubsub-with-backbone-events.herokuapp.com/) | [Code](https://github.com/igorlima/pubsub-with-backbone-events)  
