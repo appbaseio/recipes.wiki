@@ -45,7 +45,7 @@ We hang out on Slack. Come see us at [slack.appbase.io](http://slack.appbase.io)
 Go though our [Docs](http://docs.appbase.io). Make your first API call on Appbase.
 
 ### Step 4
-After you have made your first API call on Appbase, go through the curated list of the ideas below and discuss with us on [Slack](appbase-stream.slack.com) what interests you the most. You can also suggest your own ideas.
+After you have made your first API call on Appbase, go through the curated list of the ideas below and discuss with us on [Slack](http://appbase-stream.slack.com) what interests you the most. You can also suggest your own ideas.
 
 ### Step 5
 After we confirm the project on slack, add your name to the project and you're ready to go!
