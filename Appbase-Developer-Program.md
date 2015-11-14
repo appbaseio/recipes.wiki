@@ -1,6 +1,8 @@
 
 # Get paid to write and build cool stuff with Appbase.io
 
+[Our Slack channel](http://appbase-stream.slack.com)
+
 [Appbase.io](https://appbase.io) offers a data streams API for building reactive interfaces. It allows to query realtime streams with the same convenience as querying a historical database. We have only scratched the surface of what's possible with the API.
 
 We are looking for creative showcases and tutorials on how reactive apps can be built with frontend libraries using appbase.io.
