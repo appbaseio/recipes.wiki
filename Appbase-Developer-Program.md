@@ -1,6 +1,6 @@
 
 # Get paid to write and build cool stuff with Appbase.io
-[Join us on #slack - slack.appbase.io](http://slack.appbase.io)
+[Join us on #slack - slack.appbase.io](http://slack.appbase.io)  
 [Login link for #slack - appbase-stream.slack.com](http://appbase-stream.slack.com)
 
 [Appbase.io](https://appbase.io) offers a data streams API for building reactive interfaces. It allows to query realtime streams with the same convenience as querying a historical database. We have only scratched the surface of what's possible with the API.
