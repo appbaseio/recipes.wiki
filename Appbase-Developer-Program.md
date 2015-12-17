@@ -54,7 +54,7 @@ You can also check out some of our **completed projects**:
 - Realtime Colloboration tool to make meetings useful - [Demo](http://hooli.io/)  
 - Building a realtime NodeJS app with Appbase - [Blog](http://news.appbase.io/appbase-on-nodejs/) | [Demo](http://appbaseio.github.io/jam-with-friends/) | [Code](https://github.com/sagarchandarana123/Auth-Example/) 
 -  Building meetupblast: An app for the most happening meetups - [Blog](http://news.appbase.io/meetupblast/) | [Demo](http://appbaseio.github.io/meetupblast/) | [Code](https://github.com/appbaseio/meetupblast) 
-- Foursquare realtime checkins - [Demo](http://rishiloyola.github.io/Now/src/index.html) | [Code](http://appbaseio.github.io/Now/)  
+- Foursquare realtime checkins - [Demo](http://appbaseio.github.io/Now/) | [Code](https://github.com/appbaseio/Now)  
 - Realtime users view on WebGl Globe - [Demo](http://yask123.github.io/RealtimeUsersWebgl-Globe/) | [Code](https://github.com/yask123/RealtimeUsersWebgl-Globe)
 -  Bitcoin Price alert through sendgrid: [Demo](http://puneet24.github.io/bitcoin_price_alert_frontend/) | [Code](https://github.com/puneet24/bitcoin_price_alert_backend)
 
