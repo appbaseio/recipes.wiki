@@ -64,7 +64,7 @@ You can also check out some of our **completed projects**:
 
 You can pick something from the list below or you can suggest your idea as well.
 
-1. Build a reactive app using React.JS - ``Cloves Moreira Junior``  
+1. Build a reactive app using React.JS - **``Up for grabs``**    
    **Description:** This is a flexible idea where we would like to see an app built on React.JS with the appbase.io data streams API. The core principles should involve making queries with both *historic* and *new* data, which is directly binded to the view through JSON data.  
    **Example:** Build a jobsite notifier with angel.co APIs (https://angel.co/api/spec/jobs). This would involve a backend worker for inserting data into appbase.io through the Angel API at specific intervals and then using continuous queries from the React app to compose the view and allow filtering of job opportunity by city / country; whether remote ok; tags;  
    **Bonus Project:** Bonus points for building an email notifier interface using Sendgrid / Mailgun to then send emails whenever a job matches  
@@ -76,7 +76,7 @@ You can pick something from the list below or you can suggest your idea as well.
    **Bonus Project:** Bonus points for building an email notifier interface using Sendgrid / Mailgun to then send emails whenever a job matches    
    **Tags:** ``appbase.io``, ``emails``, ``NodeJS``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
 
-3. Making typeracer kind of multiplayer game - ``Anudit Verma``  
+3. Making typeracer kind of multiplayer game - **``Up for grabs``**    
    **Description:** The idea is to showcase how you can build realtime leaderboard for any game. We would like to see an app similar to type racer. The idea is that you will be making multi-player typing game where you will be streaming live score of all the players as soon as it changes. You will be required to track the position of the user in the content.  
    **Bonus Project:** Bonus points for getting the content from the Hacker news/Reddit titles and making people write them. It would be great to read the news by typing them.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
@@ -95,8 +95,8 @@ You can pick something from the list below or you can suggest your idea as well.
    **Example:** Based on the pricing plan, restrict the API.  
    **Tags:** ``Node.js``, ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
-7. Implementing surge pricing using Appbase - **``Yask Srivastava``**  
-   **Description:** We would like to build Uber like surge pricing using Appbase. This is the perfect solution to match supply and demand. It’s classic economics, supposedly: “Prices go up to encourage more drivers to go online. The increase in price is proportionate to demand".  
+7. Implementing surge pricing using Appbase - **``Up for grabs``**  
+   **Description:** We would like to build Uber like surge pricing using Appbase. This is the perfect solution to match supply and demand. It’s classic economics, supposedly: “Prices go up to encourage more drivers to go online. The increase in price is proportionate to demand". In this project, we would like to see the simulation of number of cars and number of passenger - based on which price surge should be shown.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
 8. Twitter like streaming search using Appbase - **``Up for grabs``**  
