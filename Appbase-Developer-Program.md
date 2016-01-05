@@ -57,6 +57,7 @@ You can also check out some of our **completed projects**:
 - Foursquare realtime checkins - [Demo](http://appbaseio.github.io/Now/) | [Code](https://github.com/appbaseio/Now)  
 - Realtime users view on WebGl Globe - [Demo](http://yask123.github.io/RealtimeUsersWebgl-Globe/) | [Code](https://github.com/yask123/RealtimeUsersWebgl-Globe)
 -  Bitcoin Price alert through sendgrid: [Demo](http://puneet24.github.io/bitcoin_price_alert_frontend/) | [Code](https://github.com/puneet24/bitcoin_price_alert_backend)
+-  Ecommerce Price drop alert through sendgrid: [Code](https://github.com/puneet24/flipkart_extension_backend)
 
 ---
 
@@ -70,13 +71,7 @@ You can pick something from the list below or you can suggest your idea as well.
    **Bonus Project:** Bonus points for building an email notifier interface using Sendgrid / Mailgun to then send emails whenever a job matches  
    **Tags:** ``React.JS``, ``appbase.io``, ``emails``, ``NodeJS``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
-
-2. Bitcoin Price alert through sendgrid - ``Puneet Agrawal``  
-   **Description:** We would like to see an app where one can set at alert for a condition on the bitcoin price and get notified whenever that satisfies. The condition could be, a fixed price or a range. This would involve a backend worker for inserting data into appbase.io by polling any Bitcoin price API at specific intervals and then using continuous queries from the Node.js app which will listen for every condition mentioned by the user.  
-   **Bonus Project:** Bonus points for building an email notifier interface using Sendgrid / Mailgun to then send emails whenever a job matches    
-   **Tags:** ``appbase.io``, ``emails``, ``NodeJS``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
-
-3. Making typeracer kind of multiplayer game - **``Up for grabs``**    
+3. Making typeracer kind of multiplayer game - ``Puneet Agarwal``    
    **Description:** The idea is to showcase how you can build realtime leaderboard for any game. We would like to see an app similar to type racer. The idea is that you will be making multi-player typing game where you will be streaming live score of all the players as soon as it changes. You will be required to track the position of the user in the content.  
    **Bonus Project:** Bonus points for getting the content from the Hacker news/Reddit titles and making people write them. It would be great to read the news by typing them.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
@@ -118,7 +113,7 @@ You can pick something from the list below or you can suggest your idea as well.
     **Note:** - You will either replace the default Mongo reliance in Telescope or build the UI from scratch (shouldn't be too hard given Meteor's high-level nature), and the article should explain the process.
     **Tags:** ``appbase.io``, ``Meteor``, ``Javascript``
 
-12. Reactive app with Ionic framework - **``Up for grabs``**  
+12. Reactive app with Ionic framework - ``Puneet Agarwal``  
     **Description:** - Ionic (like React, Angular) is a Javascript framework for building hybrid mobile apps. It's similar to Angular in many respects, and we can build a realtime app using appbase.io with Ionic.  
     **Example app:** - Building a newsfeed / messaging app with Ionic.  
     **Blog Post:** - The blog should explain how Ionic works, why appbase.io makes sense for a realtime data store, and should include codesnippets / images to describe the app from start to deployment on iOS / Android.  
@@ -146,12 +141,7 @@ You can pick something from the list below or you can suggest your idea as well.
     **Reference:** [1] https://www.npmjs.com/package/elasticsearch-reindex, this already reindexes at a type level. The idea with this plugin is to work at an index level with an appbase.io friendly interface.  
     **Tags:** ``appbase.io``, ``ElasticSearch``  
 
-17. Ecommerce price drop alert through sendgrid - ``Puneet Agarwal``  
-   **Description:** We would like to see an app where one can set price alert for the products on the famous ecommerce websites like Flipkart/Amazon. The condition could be, a fixed price, less than a amount, % change or simple gets any amount below current price. Users will get notified via e-mail whenever that satisfies. This would involve a backend worker for inserting data into appbase.io by polling the current price of product specified at specific intervals and then using continuous queries from the Node.js app which will listen for every condition mentioned by the user. You can take the input of the product through the webpage or chrome extension that sniffs it directly from the e-commerce website and allow the users to submit the condition directly from there.    
-   **Bonus Project:** Bonus points for building a feed where you can show the prices that have really high discount going on.  
-   **Tags:** ``appbase.io``,``React.js``, ``emails``, ``NodeJS``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
-
-18. Realtime Notifications with Appbase - **``Up for grabs``**  
+18. Realtime Notifications with Appbase - ``Puneet Agarwal``  
    **Description:** Notifications are vital part of product these days. We would like to see an app where you have realtime notifications like Facebook. Notifications will be send based on the condition mentioned. You can simulate it by showing three different instances which are listening to notifications based on certain condition and then there will be a module which sends the notification with given condition. For example, you've following details of users - App version no, location, age, profession etc. Now one can send the notification to someone who is older than 21 years using version below 2.0 and is from India. The blog post should clearly showcase how one can implement realtime notifications for their products.  
    **Tags:** ``appbase.io``,``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
