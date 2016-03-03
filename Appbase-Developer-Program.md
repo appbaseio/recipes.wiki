@@ -80,7 +80,7 @@ You can pick something from the list below or you can suggest your idea as well.
    **Description:**  Recently launched Ola cabs API needs does not provide you continous update of the ride - you need to poll everytime you need an update. We can turn their API to streaming API. The idea is similar to building a real-time continuous API like [Twitter streaming API](https://dev.twitter.com/streaming/overview). This would involve a backend worker for inserting data into appbase.io by polling Ola cabs API at specific intervals and then anybody can subscribe to Appbase API. For your reference, [Here](https://blog.pusher.com/pusher-realtime-reddit-api/) is how Pusher transformed Reddit API into realtime API.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js) 
  
-5. Building real time newsfeed like Twitter or Facebook - ``Madi Paris``  
+5. Building real time newsfeed like Twitter or Facebook - **``Up for grabs``**  
    **Description:** We would like to show developers how they can build realtime personalized newsfeed. You can populate the data for the feed by running a backend worker for inserting data into appbase.io which will poll any data API at specific intervals or streaming data source ( Like Twitter or Instagram ). In the frontend, you still run the streaming query of appbase which will serve the purpose of showing the historical data along with the real time update with just one query. You can look at reference article [here](http://www.codinginboulder.com/2013/08/17/building-a-newsfeed-with-pusher-websocket-rails-and-angularjs/) and [here](http://www.pubnub.com/blog/the-easiest-way-to-create-a-realtime-rss-feed-using-python-and-javascript/).  
    **Bonus Project:** Bonus points for implement the follower mechanism like twitter and showing the newsfeed only to the followers/subscribers.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
@@ -90,7 +90,7 @@ You can pick something from the list below or you can suggest your idea as well.
    **Example:** Based on the pricing plan, restrict the API.  
    **Tags:** ``Node.js``, ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
-7. Implementing surge pricing using Appbase - **``Yask Srivastava``**  
+7. Implementing surge pricing using Appbase - **``Up for grabs``**  
    **Description:** We would like to build Uber like surge pricing using Appbase. This is the perfect solution to match supply and demand. It’s classic economics, supposedly: “Prices go up to encourage more drivers to go online. The increase in price is proportionate to demand". In this project, we would like to see the simulation of number of cars and number of passenger - based on which price surge should be shown.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
@@ -98,7 +98,7 @@ You can pick something from the list below or you can suggest your idea as well.
    **Description:** Twitter has really awesome search which is not only fast but beyond realtime. Whenever I search for any hashtags, it does not only show old results but also pushes the tweets which were created after you searched and matches your search query. The idea is to showcase how one can built streaming search like Twitter using Appbase. This project is highly conceptual and would require you to completely explain the difference from the alternatives. [Here](http://www.confluent.io/blog/real-time-full-text-search-with-luwak-and-samza/) is the reference blog post that we want to write.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
   
-9. Build a live blogging platform using React.JS and Appbase - **``Lakhan Samani``**    
+9. Build a live blogging platform using React.JS and Appbase - **``Up for grabs``**  
     **Description:** Blogging platform allows user to create their own blog with live feeds on it. The idea is to have live discussion on your blog. So people can come and comment on your blog posts. It will be tool like [Tinypress](https://tinypress.co/) which will allow user to create their blog on github.  
    **Tags:** ``appbase.io``, ``React.js``
 
@@ -113,7 +113,7 @@ You can pick something from the list below or you can suggest your idea as well.
     **Note:** - You will either replace the default Mongo reliance in Telescope or build the UI from scratch (shouldn't be too hard given Meteor's high-level nature), and the article should explain the process.
     **Tags:** ``appbase.io``, ``Meteor``, ``Javascript``
 
-12. Reactive app with Ionic framework - ``Puneet Agarwal``  
+12. Reactive app with Ionic framework - **``Up for grabs``**  
     **Description:** - Ionic (like React, Angular) is a Javascript framework for building hybrid mobile apps. It's similar to Angular in many respects, and we can build a realtime app using appbase.io with Ionic.  
     **Example app:** - Building a newsfeed / messaging app with Ionic.  
     **Blog Post:** - The blog should explain how Ionic works, why appbase.io makes sense for a realtime data store, and should include codesnippets / images to describe the app from start to deployment on iOS / Android.  
