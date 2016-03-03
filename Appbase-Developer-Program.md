@@ -65,7 +65,7 @@ You can also check out some of our **completed projects**:
 
 You can pick something from the list below or you can suggest your idea as well.
 
-1. Build a reactive app using React.JS - **``Up for grabs``**    
+1. Build a reactive app using React.JS - **``Cloves Junior``**    
    **Description:** This is a flexible idea where we would like to see an app built on React.JS with the appbase.io data streams API. The core principles should involve making queries with both *historic* and *new* data, which is directly binded to the view through JSON data.  
    **Example:** Build a jobsite notifier with angel.co APIs (https://angel.co/api/spec/jobs). This would involve a backend worker for inserting data into appbase.io through the Angel API at specific intervals and then using continuous queries from the React app to compose the view and allow filtering of job opportunity by city / country; whether remote ok; tags;  
    **Bonus Project:** Bonus points for building an email notifier interface using Sendgrid / Mailgun to then send emails whenever a job matches  
