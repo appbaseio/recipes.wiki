@@ -120,7 +120,7 @@ You can pick something from the list below or you can suggest your idea as well.
     **Blog Post:** - The blog should explain how Ionic works, why appbase.io makes sense for a realtime data store, and should include codesnippets / images to describe the app from start to deployment on iOS / Android.  
     **Tags:** ``appbase.io``, ``Ionic``, ``Javascript``
 
-13. Kinesis Streams importer for Appbase.io - **``Up for grabs``**  
+13. Kinesis Streams importer for Appbase.io - **``Rishi``**  
     **Description:** - Build a consumer for Kinesis streams that imports data into an appbase.io app. AWS Kinesis is nifty for using as an event source for realtime data. A kinesis consumer would take all the data from the Kinesis stream and store into an appbase.io app for a realtime queriable consumption. This should be a standalone software with a CLI interface.
     **Blog Post:** - Blog post should touch on the use-cases of Kinesis and why importing data into appbase.io is useful (for realtime queries), should have a step-by-step tutorial on how to use it.  
     **Reference:** - [1] http://docs.aws.amazon.com/kinesis/latest/dev/amazon-kinesis-consumers.html  
