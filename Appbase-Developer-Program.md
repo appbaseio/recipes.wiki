@@ -76,7 +76,7 @@ You can pick something from the list below or you can suggest your idea as well.
    **Bonus Project:** Bonus points for getting the content from the Hacker news/Reddit titles and making people write them. It would be great to read the news by typing them.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
 
-4. Turn Ola cabs Ride tracking API into streaming API - ``Yask Srivastava``  
+4. Turn Ola cabs Ride tracking API into streaming API - ``Up for grabs``  
    **Description:**  Recently launched Ola cabs API needs does not provide you continous update of the ride - you need to poll everytime you need an update. We can turn their API to streaming API. The idea is similar to building a real-time continuous API like [Twitter streaming API](https://dev.twitter.com/streaming/overview). This would involve a backend worker for inserting data into appbase.io by polling Ola cabs API at specific intervals and then anybody can subscribe to Appbase API. For your reference, [Here](https://blog.pusher.com/pusher-realtime-reddit-api/) is how Pusher transformed Reddit API into realtime API.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js) 
  
@@ -99,10 +99,11 @@ You can pick something from the list below or you can suggest your idea as well.
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)
   
 9. Build a live blogging platform using React.JS and Appbase - **``Up for grabs``**  
-    **Description:** Blogging platform allows user to create their own blog with live feeds on it. The idea is to have live discussion on your blog. So people can come and comment on your blog posts. It will be tool like [Tinypress](https://tinypress.co/) which will allow user to create their blog on github.  
+    **Description:** Blogging platform allows user to create their own blog with live feeds on it. The idea is to have live discussion on your blog. So people can come and comment on your blog posts. It will be open source tool like [Tinypress](https://tinypress.co/) which will allow users to build and deploy easily and can have their own blog ready in few minutes. Blog posts will gets update by the push mechanism of appbase, i.e. it gives live data on blog page.    
+   **Bonus Project:** Bonus points for building the discussion/comments on the blog. It will be updated real-time with Appbase continuous query.  
    **Tags:** ``appbase.io``, ``React.js``
 
-10. Multi-threaded realtime chat like euphoria.io - **``Started - Anjali``**  
+10. Multi-threaded realtime chat like euphoria.io - **``Anjali``**  
     **Description:** A multi-threaded chat where each top level topic is considered a discussion, and discussions can have any level of nested replies. This is also how Hacker News comments / reddit threads work. A straightforward data model mapping here is tying every room to an appbase.io **type** - making each type capable of full-text search and top-level chats within a type modeled as documents. Each reply can be embedded as nested JSON within a high-level document.  
 ![](https://i.imgur.com/83yr5sd.png)
     **Tags:** ``appbase.io``, ``websockets``  
@@ -131,7 +132,7 @@ You can pick something from the list below or you can suggest your idea as well.
     **Blog Post:** - Explains when socket.io is useful with appbase - 1.) security middleware, 2.) knowing live users on a query.  
     **Tags:** ``appbase.io``, ``socket.io``, ``Javascript``
 
-15. Live stat notification using Appbase - ``Yask Srivastava``    
+15. Live stat notification using Appbase - ``Up for grabs``    
    **Description:** The idea is to build a realtime stat notification to showcase how many users are viewing the page currently. For example, Expedia (and other hotel sites) have alerts that come and go that say things such as, "17 people have booked this hotel this week.". Basically, people are more inclined to buy something or perform actions if they believe that other people have done the same. It gives them confidence and a belief that their actions are 'approved' by other people. [Here](http://ux.stackexchange.com/questions/33515/are-live-stats-effective-e-g-5-people-are-viewing-this-hotel-right-now) is the reference to the problem statement.  
    **References:** This uses the socket.io + appbase.io idea, and needs that for showing live user statistics.  
    **Tags:** ``appbase.io``, ``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)   
@@ -141,7 +142,7 @@ You can pick something from the list below or you can suggest your idea as well.
     **Reference:** [1] https://www.npmjs.com/package/elasticsearch-reindex, this already reindexes at a type level. The idea with this plugin is to work at an index level with an appbase.io friendly interface.  
     **Tags:** ``appbase.io``, ``ElasticSearch``  
 
-18. Realtime Notifications with Appbase - ``Puneet Agarwal``  
+18. Real-time Notifications with Appbase - ``Up for grabs``  
    **Description:** Notifications are vital part of product these days. We would like to see an app where you have realtime notifications like Facebook. Notifications will be send based on the condition mentioned. You can simulate it by showing three different instances which are listening to notifications based on certain condition and then there will be a module which sends the notification with given condition. For example, you've following details of users - App version no, location, age, profession etc. Now one can send the notification to someone who is older than 21 years using version below 2.0 and is from India. The blog post should clearly showcase how one can implement realtime notifications for their products.  
    **Tags:** ``appbase.io``,``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)  
 
@@ -150,9 +151,7 @@ You can pick something from the list below or you can suggest your idea as well.
    **Description:** We want to build an app in Ionic which will show which are the most interesting places to workout in the city. The app should show realtime location of people, allow users to see the popular tracks and follow the track people who are walking/running right now. You will be using Appbase to streaming the live location of the users and outlining the path.  
    **Tags:** ``appbase.io``, ``Ionic``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``Javascript`` 
 
-20. Realtime working on status reporting with Appbase - **``Yash Shah``**  
-   **Description:** We would like to see an website where people can update what they are working on right now and can finish it whenever they are done. You will show the live feed of what people are working on right now and how long did it take for them to complete it. Few example posts can be like they went to gym and did push up or trying to impress a girl, solving a bug, etc. There should be option to make public groups (like companies) and everyone can track whatever everyone in the team is working on. You can checkout the reference to similar website [Workingon here](https://www.workingon.co/) but you will make it public feed.  
-   **Tags:** ``appbase.io``,``React.js``, [``appbase-js``](https://github.com/appbaseio/appbase-js)   
+ 
 
 ## Ongoing Contributions
 For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
