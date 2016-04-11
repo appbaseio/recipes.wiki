@@ -149,9 +149,11 @@ You can pick something from the list below or you can suggest your idea as well.
 
 18. Workout spot tracking with Ionic - **``Up for grabs``**  
    **Description:** We want to build an app in Ionic which will show which are the most interesting places to workout in the city. The app should show realtime location of people, allow users to see the popular tracks and follow the track people who are walking/running right now. You will be using Appbase to streaming the live location of the users and outlining the path.  
-   **Tags:** ``appbase.io``, ``Ionic``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``Javascript`` 
+   **Tags:** ``appbase.io``, ``Ionic``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``Javascript``     
 
- 
+ 19. Product hunt chrome extension with live filters - **``Up for grabs``**  
+   **Description:** We want to create Product hunt chrome extension where you can view personalized products in every new tab. There is already an official chrome extension but it just displays you the top product. There are many developers who just want to view the products in their field of interest ( Music, Productivity tools, AI, etc ). Many startups just want to know what's happening in the market of their relevant industry. Idea is to create a filtered view of product hunt where you can select topics that are of your interested and when a new product is submitted, you're notified in realtime about it.  
+   **Tags:** ``appbase.io``, ``Chrome Extension``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``Javascript``  
 
 ## Ongoing Contributions
 For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
