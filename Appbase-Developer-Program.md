@@ -155,5 +155,10 @@ You can pick something from the list below or you can suggest your idea as well.
    **Description:** We want to create Product hunt chrome extension where you can view personalized products in every new tab. There is already an official chrome extension but it just displays you the top product. There are many developers who just want to view the products in their field of interest ( Music, Productivity tools, AI, etc ). Many startups just want to know what's happening in the market of their relevant industry. Idea is to create a filtered view of product hunt where you can select topics that are of your interested and when a new product is submitted, you're notified in realtime about it.  
    **Tags:** ``appbase.io``, ``Chrome Extension``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``Javascript``  
 
+19. Realtime Chat Application as you Type- **``Up for grabs``**  
+   **Description:** We want to see a real-time chatting app where user can chat even faster, you see your friend’s messages as they are writing it and can answer before they are done. We would like to see an app which is build and run on Mac, Windows, and Linux.
+   **Bonus Project:** Bonus points for building the search functionality on the chats.   
+   **Tags:** ``appbase.io``, ``electron``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``AngularJS``  
+
 ## Ongoing Contributions
 For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
