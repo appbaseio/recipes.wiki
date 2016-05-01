@@ -156,7 +156,7 @@ You can pick something from the list below or you can suggest your idea as well.
    **Tags:** ``appbase.io``, ``Chrome Extension``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``Javascript``  
 
 19. Realtime Chat Application as you Type- **``Up for grabs``**  
-   **Description:** We want to see a real-time chatting app where user can chat even faster, you see your friend’s messages as they are writing it and can answer before they are done. We would like to see an app which is build and run on Mac, Windows, and Linux.
+   **Description:** We want to see a real-time chatting app where user can chat even faster, you see your friend’s messages as they are writing it and can answer before they are done. We would like to see an app which is build and run on Mac, Windows, and Linux.     
    **Bonus Project:** Bonus points for building the search functionality on the chats.   
    **Tags:** ``appbase.io``, ``electron``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``AngularJS``  
 
