@@ -1,0 +1,1 @@
+The page URL has changed, new URL is - https://github.com/appbaseio/recipes/wiki/appbase.io-makers'-program.
