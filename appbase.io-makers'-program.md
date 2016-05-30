@@ -158,7 +158,12 @@ You can pick something from the list below or you can suggest your idea as well.
 19. Realtime Chat Application as you Type- **``Up for grabs``**  
    **Description:** We want to see a real-time chatting app where user can chat even faster, you see your friend’s messages as they are writing it and can answer before they are done. We would like to see an app which is build and run on Mac, Windows, and Linux. [here](https://www.pitput.eu) is the reference project.    
    **Bonus Project:** Bonus points for building the search functionality on the chats.   
-   **Tags:** ``appbase.io``, ``electron``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``AngularJS``  
+   **Tags:** ``appbase.io``, ``electron``, [``appbase-js``](https://github.com/appbaseio/appbase-js), ``AngularJS`` 
+
+20. Appbase-backed CCTV for the IOT - **``Ander Juaristi``**
+    **Description:** We'll take a webcam supporting UVC (almost all of them do, actually) and plug it into a Raspberry Pi, or anything running Linux. We take snapshots from that camera periodically and push them to Appbase. We use the V4L2 API for that, already embedded into the kernel, and libcurl to talk to Appbase via REST. Then, from another client, we pull them from Appbase, and display them (using SDL, for example). SDL is cross-platform so this should also work on Windows. Snapshots could be taken periodically as specified by the user, say, every 5 seconds, or we could also stream live video (ie. take snapshots as fast as we can using `mmap()`-ed V4L2). The end user would set this capture rate at his own discretion. This would be written in C/C++.
+    **Bonus project:** The original project was thought to have only one camera and client. If I have time, it'd be nice to have more than one camera streaming pictures to Appbase, and more than one clients pulling them down, as well.
+    **Tags:** ``appbase.io``, ``cURL``, ``V4L2``, ``UVC``, ``SDL``
 
 ## Ongoing Contributions
 For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
