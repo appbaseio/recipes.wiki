@@ -103,7 +103,7 @@ You can pick something from the list below or you can suggest your idea as well.
    **Bonus Project:** Bonus points for building the discussion/comments on the blog. It will be updated real-time with Appbase continuous query.  
    **Tags:** ``appbase.io``, ``React.js``
 
-10. Multi-threaded realtime chat like euphoria.io - **``Anjali``**  
+10. Multi-threaded realtime chat like euphoria.io - ``Up for grabs``   
     **Description:** A multi-threaded chat where each top level topic is considered a discussion, and discussions can have any level of nested replies. This is also how Hacker News comments / reddit threads work. A straightforward data model mapping here is tying every room to an appbase.io **type** - making each type capable of full-text search and top-level chats within a type modeled as documents. Each reply can be embedded as nested JSON within a high-level document.  
 ![](https://i.imgur.com/83yr5sd.png)
     **Tags:** ``appbase.io``, ``websockets``  
