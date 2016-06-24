@@ -168,5 +168,23 @@ You can pick something from the list below or you can suggest your idea as well.
 
    **Tags:** ``appbase.io``, ``cURL``, ``V4L2``, ``UVC``, ``SDL``
 
+21. Streaming Analytics with Apache Spark - **``Up for grabs``**
+
+    **Description:** Apache Spark is a very popular engine for large-scale data processing. Spark streaming is a good complement to Appbase for big data and machine learning / graph / stream processing. There is an existing [``elasticsearch-hadoop``](https://github.com/elastic/elasticsearch-hadoop) project that provides a [spark library for querying Elasticsearch](https://github.com/elastic/elasticsearch-hadoop). We would like to extend this library to implement a streaming queries interface using appbase.io that can keep up-to-date RDDs with Elasticsearch queries.
+
+    **Example Interface of the Library**
+
+    ```scala
+import org.elasticsearch.spark._
+
+..
+val conf = ...
+val sc = new SparkContext(conf)
+sc.esRDD("radio/artists", "?q=me*")
+sc.appbaseRDD("radio/artists", "?q=me*&stream=true")  /* keeps the spark context in sync with the query */
+```  
+
+    **Tags:** ``Scala``, ``Java``, ``Spark``, ``appbase.io``
+
 ## Ongoing Contributions
 For the developers who impress us, there will be an opportunity to be involved in some of our more involved bleeding edge open-source projects.
